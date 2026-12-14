@@ -1,5 +1,7 @@
 # MCP Chat
 
+> **Practice project.** Built while taking Anthropic's MCP (Model Context Protocol) course. The base project comes from the course; my work is the implementation of the MCP server features in `mcp_server.py`, starting with the tools to read and edit documents.
+
 MCP Chat is a command-line interface application that enables interactive chat capabilities with AI models through the Anthropic API. The application supports document retrieval, command-based prompts, and extensible tool integrations via the MCP (Model Context Protocol) architecture.
 
 ## Prerequisites
